@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AssetFlow Analytics</title>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+  <!-- Placeholder for Firebase config if needed by the app logic -->
+  <script>
+    // Mock config to prevent immediate crash if not provided
+    window.__firebase_config = JSON.stringify({
+      apiKey: "mock-api-key",
+      authDomain: "mock-project.firebaseapp.com",
+      projectId: "mock-project",
+      storageBucket: "mock-project.appspot.com",
+      messagingSenderId: "00000000000",
+      appId: "1:00000000000:web:00000000000000"
+    });
+    window.__app_id = "local-dev";
+  </script>
+</body>
+
+</html>
